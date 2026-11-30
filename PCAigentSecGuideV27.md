@@ -50,6 +50,10 @@ Human reference data is delivered only through the Interim Git VM.
 
 ### 1.3 Components
 
+![Architecture Diagram][arch-img-1]
+
+[arch-img-1]: ./assets/media/images/sec_structure_1.png
+
 ![233b9f96-b7fe-449e-a032-fd184e7a4a76](file:///C:/Users/chuck/Pictures/Typedown/233b9f96-b7fe-449e-a032-fd184e7a4a76.png)
 
 * Windows 11 PC
