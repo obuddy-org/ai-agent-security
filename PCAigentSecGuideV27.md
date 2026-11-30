@@ -6667,6 +6667,8 @@ After familiarizing yourself with the basics, the following can be attempted as 
 This structure essentially adds another AI Agent VM to perform the internet research.  It can write documents and push to its own branch on the Interim Git VM, but it cannot perform any installing or execution tasks.  The guardrail is another component that will examine the content created and block malicious ones.  The Human can then use the Human Dev VM to review the information researched, fetched, modified, or analyzed by the No Execute AI Agent VM.  If the content is safe, then the human user can move it to the branch the original AI Agent can fetch and use.  Certainly, the human dev can make use of the local model to perform the review too, since LM Studio should have not execute capability configured.  But beware of a peculiar hack called cross agent talk.
 This benefit of this structure is research and latest information fetch automation.  
 
+Now, you can explore more improvement opportunities in terms of both security and convenience!  For example,
+
 ## AI Model Subscription Based Architecture
 
 ![Architecture Diagram][arch-img-2]
@@ -6678,8 +6680,6 @@ This benefit of this structure is research and latest information fetch automati
 ![Architecture Diagram][arch-img-3]
 
 [arch-img-3]: ./assets/media/images/sec_structure_3.png
-
-Now, you can explore more improvement opportunities in terms of both security and convenience!
 
 
 
