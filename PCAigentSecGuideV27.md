@@ -6675,12 +6675,10 @@ Now, you can explore more improvement opportunities in terms of both security an
 
 [arch-img-2]: ./assets/media/images/sec_structure_2.png
 
-## AI Research Heavy Usage Architecture
+## AI Research Heavy Use Case Architecture
 
 ![Architecture Diagram][arch-img-3]
 
 [arch-img-3]: ./assets/media/images/sec_structure_3.png
-
-
 
 *End of PC AI Agent Security Guide v27*
