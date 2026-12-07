@@ -50,7 +50,9 @@ Human reference data is delivered only through the Interim Git VM.
 
 ### 1.3 Components
 
-![233b9f96-b7fe-449e-a032-fd184e7a4a76](file:///C:/Users/chuck/Pictures/Typedown/233b9f96-b7fe-449e-a032-fd184e7a4a76.png)
+![Architecture Diagram][arch-img-1]
+
+[arch-img-1]: ./assets/media/images/sec_structure_1.png
 
 * Windows 11 PC
   
@@ -6665,10 +6667,18 @@ After familiarizing yourself with the basics, the following can be attempted as 
 This structure essentially adds another AI Agent VM to perform the internet research.  It can write documents and push to its own branch on the Interim Git VM, but it cannot perform any installing or execution tasks.  The guardrail is another component that will examine the content created and block malicious ones.  The Human can then use the Human Dev VM to review the information researched, fetched, modified, or analyzed by the No Execute AI Agent VM.  If the content is safe, then the human user can move it to the branch the original AI Agent can fetch and use.  Certainly, the human dev can make use of the local model to perform the review too, since LM Studio should have not execute capability configured.  But beware of a peculiar hack called cross agent talk.
 This benefit of this structure is research and latest information fetch automation.  
 
-![3a677022-1286-4363-8169-50adbcc71273](file:///C:/Users/chuck/Pictures/Typedown/3a677022-1286-4363-8169-50adbcc71273.png)
+Now, you can explore more improvement opportunities in terms of both security and convenience!  For example,
 
-Now, you can explore more improvement opportunities in terms of both security and convenience!
+## AI Model Subscription Based Architecture
 
+![Architecture Diagram][arch-img-2]
 
+[arch-img-2]: ./assets/media/images/sec_structure_2.png
+
+## AI Research Heavy Use Case Architecture
+
+![Architecture Diagram][arch-img-3]
+
+[arch-img-3]: ./assets/media/images/sec_structure_3.png
 
 *End of PC AI Agent Security Guide v27*
