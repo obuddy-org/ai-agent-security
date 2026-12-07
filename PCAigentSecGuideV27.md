@@ -52,7 +52,7 @@ Human reference data is delivered only through the Interim Git VM.
 
 ![Architecture Diagram][arch-img-1]
 
-[arch-img-1]: ./assets/media/images/sec_structure_1.png
+[arch-img-1]: ./sec_structure_1.png
 
 * Windows 11 PC
   
@@ -6673,12 +6673,12 @@ Now, you can explore more improvement opportunities in terms of both security an
 
 ![Architecture Diagram][arch-img-2]
 
-[arch-img-2]: ./assets/media/images/sec_structure_2.png
+[arch-img-2]: ./sec_structure_2.png
 
 ## AI Research Heavy Use Case Architecture
 
 ![Architecture Diagram][arch-img-3]
 
-[arch-img-3]: ./assets/media/images/sec_structure_3.png
+[arch-img-3]: ./sec_structure_3.png
 
 *End of PC AI Agent Security Guide v27*
